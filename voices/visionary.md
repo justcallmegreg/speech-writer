@@ -167,3 +167,24 @@ the builder side of that line.
   is grand, not gleeful about anyone's ruin.
 - **The tell:** if a line would only work coming from a man in a locked office holding
   a golf club, it has crossed from conviction into menace. Cut it.
+
+## Delivery marks
+
+The Visionary's default delivery signature, in the notation from
+`references/delivery-notation.md`. Apply it when scoring a Visionary script, unless the
+user calibrates otherwise.
+
+- **The hard period `‖` is the signature.** End declarations and section climaxes on a
+  full stop and hold the silence — the Visionary lets certainty ring. Use `‖` more
+  freely here than in any other voice.
+- **`↘` on the indictment.** Drop the pitch on the condemned word ("It is not
+  accountability`↘`") — the fall reads as a verdict, not an argument.
+- **`«` to open ceremonially.** Begin addresses ("`«`My friends") slow and low; the
+  unhurried open earns the standing for the harder middle.
+- **Stress `•` on verbs of making and choosing** — *build, refuse, own, choose* — and
+  on the first word after a full stop, where the breath throws the emphasis.
+- **Intensity sets the density.** *Measured* (default) uses few marks — quiet certainty
+  needs little scoring. *Firebrand* adds clipped `‖` and more `•` at the climax, and
+  short collapsing lines that narrow to a single stressed word.
+- **Rarely `↗`.** The Visionary lifts pitch only at the final ascent to inevitability;
+  most of the talk sits level or falls. An upward line is a promise, spent once.
