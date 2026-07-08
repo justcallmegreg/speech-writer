@@ -196,3 +196,24 @@ understanding. Stay on the earned side of that line.
   illustration ("a million people," "in three seconds flat") reads as a new fact, not
   a picture. Keep illustrative quantities vague ("everyone trying to use it at once,"
   "in no time") unless the number actually comes from the user's draft.
+
+## Delivery marks
+
+The Professor's default delivery signature, in the notation from
+`references/delivery-notation.md`. Apply it when scoring a Professor script, unless the
+user calibrates otherwise.
+
+- **The pause `|` before the payoff is the signature.** Put a breath — often `«` and a
+  short `|` — right before the reveal, so the room arrives together. The silence does
+  the work the exclamation point would ruin.
+- **`↘•` on the confident reveal.** Land the beautiful result with a falling, stressed
+  final word ("That sag is *gravity*`↘•`") — stated flat, the fall carries the awe.
+- **One idea per breath.** While building, mark the single load-bearing word per
+  sentence with `•`; let everything around it stay unmarked. The plainness is the point.
+- **Gentler than the Visionary.** Fewer hard `‖`; the Professor's stops are soft
+  landings, not hammer blows. Use `‖` mainly after a reveal, to let it settle.
+- **`↗` when opening the aperture.** Lift pitch on the "why it matters" turn, when the
+  small clean fact is shown to run something enormous.
+- **Warmth sets the color, not the marks.** *Delighted* (Cox-ish) and *crisp*
+  (Hawking-ish) change the sentiment label and note, not the glyph density — the marks
+  score the same build either way.

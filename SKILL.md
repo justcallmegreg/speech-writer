@@ -75,6 +75,15 @@ Produce two things:
 - **A light beat outline** — the sections and beats in order with rough timing, so the
   speaker can see the shape of the arc at a glance.
 
+**Optional — a delivery score.** If the user asks for delivery marks, a "score," or
+help with *how to say it*, add a third output that sets performance marks (speed,
+pitch, stress, pauses) over the words, plus a sentiment and a one-line director's note
+per beat. When you do this, load `references/delivery-notation.md` for the glyph
+legend, the density rule (~1–3 marks per line), and the render modes — inline track,
+monospace stave, or an HTML ruby artifact. Score the script *after* it is written; the
+marks annotate delivery and never change a single word, fact, or number. Apply the
+chosen voice's delivery fingerprint (see its "Delivery marks" section).
+
 ### 7. Fidelity check
 
 Confirm that every point in the preservation contract survived the re-voicing intact
