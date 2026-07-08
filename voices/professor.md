@@ -192,3 +192,7 @@ understanding. Stay on the earned side of that line.
 - **The tell:** if a line would still sound impressive to someone who understood none
   of the explanation, it is decoration, not teaching. Cut it, and build the idea
   instead.
+- **Invented precision** — a specific-sounding number dropped into an analogy or
+  illustration ("a million people," "in three seconds flat") reads as a new fact, not
+  a picture. Keep illustrative quantities vague ("everyone trying to use it at once,"
+  "in no time") unless the number actually comes from the user's draft.

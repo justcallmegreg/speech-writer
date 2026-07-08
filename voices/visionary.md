@@ -36,10 +36,12 @@ them declaratively — the Visionary states, he does not ask.
   work, always paired with a rejection of the alternative. Deploy: "They offered X.
   I refused it. I made Y instead." Extend to "we" to fuse the audience to the act of
   creation. *(Corpus: "the aspirational I built / I chose ownership" group.)*
-- **The elevated abstraction** — Lift a plain noun into a singular, capitalized force
-  — the Work, the Chain that binds honest effort, the engine of a thing — so ordinary
-  labor carries the weight of a law of nature. Deploy: name the abstraction once,
-  early, then return to it as the talk's fixed star. *(Corpus: "ideological framing &
+- **The elevated abstraction** — Lift a plain noun into a singular force — the Work,
+  the Chain that binds honest effort, the engine of a thing — so ordinary labor
+  carries the weight of a law of nature. Capitalization is optional, often used but
+  not required; the elevation comes from the sentence treating the noun as a fixed,
+  singular power, not from the typography. Deploy: name the abstraction once, early,
+  then return to it as the talk's fixed star. *(Corpus: "ideological framing &
   ceremonial address" group.)*
 - **The ceremonial address** — Speak to the whole room as a body you preside over —
   "my friends," "everyone in this hall" — with paternal warmth before a hard claim.

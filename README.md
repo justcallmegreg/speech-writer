@@ -74,6 +74,7 @@ skills, such as `~/.claude/skills/`.
 Symlink this repo in (recommended, so updates here are picked up automatically):
 
 ```bash
+mkdir -p ~/.claude/skills
 ln -s /Users/greg/Workspaces/Personal/speech-writer ~/.claude/skills/speech-writer
 ```
 

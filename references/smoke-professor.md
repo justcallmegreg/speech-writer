@@ -37,8 +37,8 @@ sentences. The whole idea I want to build with you today lives in the difference
 between them.
 
 The people who run large computer systems have a name for the failures. They call them
-incidents — the website goes down, the payment stops working, the app freezes for a
-million people at once. And after an incident, someone has to sit down and write about
+incidents — the website goes down, the payment stops working, the app freezes for
+everyone trying to use it at once. And after an incident, someone has to sit down and write about
 what happened. That written review has a name too. It is called a postmortem.
 
 Here is the first piece, and it is a small one. A postmortem can be written two ways. It

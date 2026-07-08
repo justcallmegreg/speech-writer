@@ -92,6 +92,7 @@ These four rules are absolute and apply to every talk, in both voices.
 - **Declarative confidence** — prefer declarative statements over rhetorical questions
   in both voices. No open questions handed to the room; the speaker handles criticism
   live.
-- **Style, not copying** — distill technique; never reproduce Ryan's transcript lines
-  verbatim in the user's talk.
+- **Style, not copying** — distill technique; never reproduce a source figure's
+  distinctive lines verbatim in the user's talk — not Ryan's transcript lines for the
+  Visionary, nor Feynman/Cox/Hawking's for the Professor.
 - **Speakable** — everything written for the ear and the breath.

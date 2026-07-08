@@ -45,7 +45,7 @@ First-person claims of authorship, always paired with a rejection of the alterna
 - "I rejected those answers. Instead, I choose something different. I choose the impossible. I chose… Rapture." — opening bathysphere monologue; the founding claim of personal ownership over the city.
 - "God did not plant the seeds of this Arcadia; I did." — Arcadia radio broadcast, after Ryan describes burning his own forest rather than let it be nationalized as a public park.
 - "My journey to Rapture was my second exodus. In 1919, I fled a country that had traded in despotism for insanity." — biographical speech; casts his own history as an origin myth.
-- "In what country is there a place for people like me?" — spoken at the Lighthouse (game intro); the rhetorical justification for building Rapture at all.
+- "In what country is there a place for people like me?" — spoken at the Lighthouse (game intro); the rhetorical justification for building Rapture at all. (rhetorical question)
 
 ### Cadence exemplars (for rhythm study)
 Short, hard-stressed clauses built for spoken delivery, not reading.
